@@ -1,1 +1,0 @@
-# yubi-challenge
