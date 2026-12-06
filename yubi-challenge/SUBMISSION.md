@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** Tamma Nikhil Reddy
-**Institution & Roll Identifier:** VIT-AP | 23BCE7979
-**GitHub Repository Link:** https://github.com/tammaNikhil/High-Precision_Bond_Pricing_Engine
-**Target Commit Hash:** [FILL: SHA]
+**Candidate Name:** Tamma Nikhil Reddy<br>
+**Institution & Roll Identifier:** VIT-AP | 23BCE7979<br>
+**GitHub Repository Link:** https://github.com/tammaNikhil/High-Precision_Bond_Pricing_Engine<br>
+**Target Commit Hash:** 2e8f5ac773c1275b06cdc3d69632fa67b3fd32a0
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically from term sheets (frequency, day count, business-day rules, stubs, amortisation) and market data (yields, par curve): cash flows, accrued interest, clean/dirty price, yield, duration/convexity/DV01 and price elasticity of demand, at 100k+ bonds per run.
