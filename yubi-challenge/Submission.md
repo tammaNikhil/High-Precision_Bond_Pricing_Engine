@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** Tamma Nikhil Reddy
-**Institution & Roll Identifier:** VIT-AP | 23BCE7979
-**GitHub Repository Link:** https://github.com/tammaNikhil/High-Precision_Bond_Pricing_Engine
+**Candidate Name:** Tamma Nikhil Reddy<br>
+**Institution & Roll Identifier:** VIT-AP | 23BCE7979<br>
+**GitHub Repository Link:** https://github.com/tammaNikhil/High-Precision_Bond_Pricing_Engine<br>
 **Target Commit Hash:** [FILL: SHA]
 
 ## 1. Problem Definition
