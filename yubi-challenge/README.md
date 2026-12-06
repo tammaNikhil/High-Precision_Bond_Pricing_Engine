@@ -3,8 +3,7 @@
 Deterministic, high-throughput bond pricing: term sheets -> schedules -> cash flows -> price / yield / risk,
 curve-based valuation, and a price-elasticity-of-demand model. Pure Python 3.12 + NumPy (only dependency, pinned).
 
-## Run it (pick one - recruiters need nothing pre-installed except Python 3 *or* Docker)
-
+## Run it 
 ```bash
 make run          # needs only Python 3.12: auto-creates .venv and installs the pinned requirements, then runs (~30-40 s)
 make test         # 81 tests, same bootstrap
@@ -33,7 +32,7 @@ TermSheet (validated, frozen)
 elasticity.*   logit demand, closed-form calibration, elasticity, revenue-maximising price, yield-elasticity
 ```
 
-## Conventions (explicit, so they can be audited)
+## Conventions 
 
 * Yield: annualised, compounded at the coupon frequency. `dirty = sum CF_k * (1 + y/f)^(-e_k)`,
   `e_k = f * (sum of day-count year fractions from settlement to period k's end)` (equals the street `w + k` for regular 30/360 and ACT/ACT-ICMA periods).
